@@ -90,20 +90,21 @@ Our selected technology ecosystem includes:
 
 ## 🏗️ Our Products & Projects
 
-### 1. KioskShield
+### 1. PrepPilot
 
-**Air-gapped, zero-network private document intelligence and automated redaction engine.**
+**A free AI study copilot for BTech students.**
 
-Designed for legal desks, accounting firms, and municipal offices to analyze sensitive records with 100% offline data sovereignty.
+Feed it your syllabus and notes, and it builds a daily revision plan and exam-style practice questions — with mock tests, flashcards, and progress tracking.
 
-- **100% Offline Local Processing:** Operates without network access; zero data leaves the physical device.
-- **Embedded Local OCR:** Layout-aware document parsing via Surya OCR & Tesseract.
-- **Visual Coordinate Citations:** Proof-anchored answers highlighting the exact text bounding box on original PDF pages.
-- **Automated PII Redaction:** Deterministic redaction of private identifiers prior to export.
+- **Daily Revision Plan & Customised Timetable:** Day-by-day plan with minutes split per topic, plus a personalised timetable with focus blocks and revision before each exam.
+- **Practice, Mock Tests & Flashcards:** Exam-style questions, timed mock tests, flashcards, and a daily quiz — all built from your own topics and questions.
+- **NotebookLM-Style Sources:** Save notes as sources, generate summaries and FAQs grounded only in them, and ask your notes questions.
+- **File Upload:** Upload PDF, Word (.docx), .txt, or .md notes instead of copy-pasting.
 
-[![KioskShield Repository](https://img.shields.io/badge/Explore-KioskShield-126BFF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/KioskShield)
+[![Try PrepPilot Live](https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge)](https://tech-x-ventures.github.io/PrepPilot/)
+[![PrepPilot Repository](https://img.shields.io/badge/Explore-PrepPilot-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/PrepPilot)
 
-<sub>Status: In active architecture and initial development.</sub>
+<sub>Status: Live at https://tech-x-ventures.github.io/PrepPilot/</sub>
 
 ### 2. Pocket
 
