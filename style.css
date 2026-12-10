@@ -823,6 +823,9 @@ nav {
 
 .project-footer {
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .link-btn {
