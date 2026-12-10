@@ -10,11 +10,11 @@
 
 Building intelligent systems, innovative software, and next-generation digital products.
 
-[![Organization](https://img.shields.io/badge/GitHub-Tech--X--Ventures-181717?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures)
+<a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-Tech--X--Ventures-181717?style=for-the-badge&logo=github" alt="Organization"></a>
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Technology-126BFF?style=for-the-badge)
 ![Innovation](https://img.shields.io/badge/Mindset-Innovation-00C8FF?style=for-the-badge)
-[![Lighthouse SEO](https://img.shields.io/badge/Lighthouse_SEO-100%25-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftech-x-ventures.github.io%2FTech-X-Ventures%2F)
-[![Lighthouse Performance](https://img.shields.io/badge/Performance-100%25-00e1ff?style=for-the-badge)](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftech-x-ventures.github.io%2FTech-X-Ventures%2F)
+<a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftech-x-ventures.github.io%2FTech-X-Ventures%2F" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Lighthouse_SEO-100%25-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Lighthouse SEO"></a>
+<a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftech-x-ventures.github.io%2FTech-X-Ventures%2F" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Performance-100%25-00e1ff?style=for-the-badge" alt="Lighthouse Performance"></a>
 
 </div>
 
@@ -101,10 +101,10 @@ Feed it your syllabus and notes, and it builds a daily revision plan and exam-st
 - **NotebookLM-Style Sources:** Save notes as sources, generate summaries and FAQs grounded only in them, and ask your notes questions.
 - **File Upload:** Upload PDF, Word (.docx), .txt, or .md notes instead of copy-pasting.
 
-[![Try PrepPilot Live](https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge)](https://tech-x-ventures.github.io/PrepPilot/)
-[![PrepPilot Repository](https://img.shields.io/badge/Explore-PrepPilot-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/PrepPilot)
+<a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge" alt="Try PrepPilot Live"></a>
+<a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-PrepPilot-00C8FF?style=for-the-badge&logo=github" alt="PrepPilot Repository"></a>
 
-<sub>Status: Live at https://tech-x-ventures.github.io/PrepPilot/</sub>
+<sub>Status: Live at <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/PrepPilot/</a></sub>
 
 ### 2. Pocket
 
@@ -116,9 +116,9 @@ Modern expense tracker and client-side financial management dashboard designed f
 - **Multi-Wallet & Subscription Tracking:** Real-time visibility into recurring charges and cash flow.
 - **Local-First Encrypted Storage:** Retain total ownership of personal transaction records.
 
-[![Pocket Repository](https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/pocket)
+<a href="https://github.com/Tech-X-Ventures/pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
 
-<sub>Status: Live at https://tech-x-ventures.github.io/Pocket/</sub>
+<sub>Status: Live at <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Pocket/</a></sub>
 
 ### 3. Family Health Companion
 
@@ -130,10 +130,10 @@ A free, voice-first family health companion — live-camera medicine proof with 
 - **Emergency Card & Calling:** Blood group, allergies, emergency contacts and doctor with one-tap call, plus "Call to remind" on missed doses.
 - **Vitals, Vaccines & Reports:** BP/sugar/weight tracking with normal-range stamps, India's UIP vaccination schedule, and a monthly family health report.
 
-[![Try Family Health Companion Live](https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge)](https://tech-x-ventures.github.io/Family-Health-Companion/)
-[![Family Health Companion Repository](https://img.shields.io/badge/Explore-Family_Health_Companion-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/Family-Health-Companion)
+<a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge" alt="Try Family Health Companion Live"></a>
+<a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Family_Health_Companion-00C8FF?style=for-the-badge&logo=github" alt="Family Health Companion Repository"></a>
 
-<sub>Status: Live — v1.0.0 at https://tech-x-ventures.github.io/Family-Health-Companion/</sub>
+<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Family-Health-Companion/</a></sub>
 
 ## 🔬 Innovation & Development
 
@@ -174,10 +174,10 @@ Interested in collaborating?
 
 **Tech-X-Ventures**
 
-- GitHub: [github.com/Tech-X-Ventures](https://github.com/Tech-X-Ventures)
-- Website: [Tech-x-Ventures](https://tech-x-ventures.github.io/Tech-X-Ventures/)
+- GitHub: <a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer">github.com/Tech-X-Ventures</a>
+- Website: <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer">Tech-x-Ventures</a>
 - LinkedIn: Coming soon
-- Email: [TechXventures@outlook.com](mailto:TechXventures@outlook.com)
+- Email: <a href="mailto:TechXventures@outlook.com" target="_blank" rel="noopener noreferrer">TechXventures@outlook.com</a>
 
 ---
 
