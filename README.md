@@ -118,7 +118,22 @@ Modern expense tracker and client-side financial management dashboard designed f
 
 [![Pocket Repository](https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/pocket)
 
-<sub>Status: Project repository created. Fintech dashboard core in development.</sub>
+<sub>Status: Live at https://tech-x-ventures.github.io/Pocket/</sub>
+
+### 3. Family Health Companion
+
+**Medicine proof, vaccines, vitals and emergency care for the whole Indian family.**
+
+A free, voice-first family health companion — live-camera medicine proof with family verification, refill alerts, Emergency Card with one-tap calling, vitals tracking, UIP vaccinations and a monthly health report.
+
+- **Medicine Proof:** Live-camera photo proof with capture time and family verification (Pending / Verified / Not clear).
+- **Emergency Card & Calling:** Blood group, allergies, emergency contacts and doctor with one-tap call, plus "Call to remind" on missed doses.
+- **Vitals, Vaccines & Reports:** BP/sugar/weight tracking with normal-range stamps, India's UIP vaccination schedule, and a monthly family health report.
+
+[![Try Family Health Companion Live](https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge)](https://tech-x-ventures.github.io/Family-Health-Companion/)
+[![Family Health Companion Repository](https://img.shields.io/badge/Explore-Family_Health_Companion-00C8FF?style=for-the-badge&logo=github)](https://github.com/Tech-X-Ventures/Family-Health-Companion)
+
+<sub>Status: Live — v1.0.0 at https://tech-x-ventures.github.io/Family-Health-Companion/</sub>
 
 ## 🔬 Innovation & Development
 
