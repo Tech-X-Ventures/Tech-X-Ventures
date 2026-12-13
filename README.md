@@ -135,6 +135,19 @@ A free, voice-first family health companion — live-camera medicine proof with 
 
 <sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Family-Health-Companion/</a></sub>
 
+### 4. CodeVault
+
+**A developer snippet vault — save, search, run and revise code snippets.**
+
+- **Save, search and run:** Save, search and run snippets with collections and tags.
+- **Flashcards and practice:** Flashcards, practice mode, revision reminders and JSON backup.
+- **Free, offline, no login:** Free, offline, no login, installable as an app.
+
+<a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_CodeVault_Live-126BFF?style=for-the-badge" alt="Try CodeVault Live"></a>
+<a href="https://github.com/Tech-X-Ventures/CodeVault" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-CodeVault-00C8FF?style=for-the-badge&logo=github" alt="CodeVault Repository"></a>
+
+<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/CodeVault/</a></sub>
+
 ## 🔬 Innovation & Development
 
 We believe technology should continuously evolve.
