@@ -3,13 +3,13 @@
 <img src="./assets/logo.jpg" alt="Tech-X-Ventures Logo" width="120" style="border-radius: 12px;"/>
 
 # TECH-X-VENTURES
+**Live link** - https://tech-x-ventures.github.io/Tech-X-Ventures/
 
 ### INNOVATE BEYOND LIMITS.
 
 **An AI & Technology Company | Software Engineering | Research & Innovation**
 
 Building intelligent systems, innovative software, and next-generation digital products.
-**Live:** <a href="https://tech-x-ventures.github.io/Tech-X-Ventures/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Tech-X-Ventures/</a>
 
 <a href="https://github.com/Tech-X-Ventures" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-Tech--X--Ventures-181717?style=for-the-badge&logo=github" alt="Organization"></a>
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Technology-126BFF?style=for-the-badge)
