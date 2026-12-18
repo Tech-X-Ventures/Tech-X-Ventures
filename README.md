@@ -102,10 +102,10 @@ Feed it your syllabus and notes, and it builds a daily revision plan and exam-st
 - **NotebookLM-Style Sources:** Save notes as sources, generate summaries and FAQs grounded only in them, and ask your notes questions.
 - **File Upload:** Upload PDF, Word (.docx), .txt, or .md notes instead of copy-pasting.
 
-<a href="https://preppilot-techx.pages.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge" alt="Try PrepPilot Live"></a>
+<a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge" alt="Try PrepPilot Live"></a>
 <a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-PrepPilot-00C8FF?style=for-the-badge&logo=github" alt="PrepPilot Repository"></a>
 
-<sub>Status: Live at <a href="https://preppilot-techx.pages.dev/" target="_blank" rel="noopener noreferrer">https://preppilot-techx.pages.dev/</a></sub>
+<sub>Status: Live at <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/PrepPilot/</a></sub>
 
 ### 2. Pocket
 
@@ -117,10 +117,10 @@ Modern expense tracker and client-side financial management dashboard designed f
 - **Multi-Wallet & Subscription Tracking:** Real-time visibility into recurring charges and cash flow.
 - **Local-First Encrypted Storage:** Retain total ownership of personal transaction records.
 
-<a href="https://pocket-techx.pages.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Pocket_Live-126BFF?style=for-the-badge" alt="Try Pocket Live"></a>
+<a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Pocket_Live-126BFF?style=for-the-badge" alt="Try Pocket Live"></a>
 <a href="https://github.com/Tech-X-Ventures/Pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
 
-<sub>Status: Live at <a href="https://pocket-techx.pages.dev/" target="_blank" rel="noopener noreferrer">https://pocket-techx.pages.dev/</a></sub>
+<sub>Status: Live at <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Pocket/</a></sub>
 
 ### 3. Family Health Companion
 
@@ -132,10 +132,10 @@ A free, voice-first family health companion — live-camera medicine proof with 
 - **Emergency Card & Calling:** Blood group, allergies, emergency contacts and doctor with one-tap call, plus "Call to remind" on missed doses.
 - **Vitals, Vaccines & Reports:** BP/sugar/weight tracking with normal-range stamps, India's UIP vaccination schedule, and a monthly family health report.
 
-<a href="https://family-health-techx.pages.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge" alt="Try Family Health Companion Live"></a>
+<a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge" alt="Try Family Health Companion Live"></a>
 <a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Family_Health_Companion-00C8FF?style=for-the-badge&logo=github" alt="Family Health Companion Repository"></a>
 
-<sub>Status: Live — v1.0.0 at <a href="https://family-health-techx.pages.dev/" target="_blank" rel="noopener noreferrer">https://family-health-techx.pages.dev/</a></sub>
+<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Family-Health-Companion/</a></sub>
 
 ### 4. CodeVault
 
@@ -145,10 +145,10 @@ A free, voice-first family health companion — live-camera medicine proof with 
 - **Flashcards and practice:** Flashcards, practice mode, revision reminders and JSON backup.
 - **Free, offline, no login:** Free, offline, no login, installable as an app.
 
-<a href="https://codevault-techx.pages.dev/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_CodeVault_Live-126BFF?style=for-the-badge" alt="Try CodeVault Live"></a>
+<a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_CodeVault_Live-126BFF?style=for-the-badge" alt="Try CodeVault Live"></a>
 <a href="https://github.com/Tech-X-Ventures/CodeVault" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-CodeVault-00C8FF?style=for-the-badge&logo=github" alt="CodeVault Repository"></a>
 
-<sub>Status: Live — v1.0.0 at <a href="https://codevault-techx.pages.dev/" target="_blank" rel="noopener noreferrer">https://codevault-techx.pages.dev/</a></sub>
+<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/CodeVault/</a></sub>
 
 ## 🔬 Innovation & Development
 
