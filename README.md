@@ -117,7 +117,8 @@ Modern expense tracker and client-side financial management dashboard designed f
 - **Multi-Wallet & Subscription Tracking:** Real-time visibility into recurring charges and cash flow.
 - **Local-First Encrypted Storage:** Retain total ownership of personal transaction records.
 
-<a href="https://github.com/Tech-X-Ventures/pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
+<a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Pocket_Live-126BFF?style=for-the-badge" alt="Try Pocket Live"></a>
+<a href="https://github.com/Tech-X-Ventures/Pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
 
 <sub>Status: Live at <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Pocket/</a></sub>
 
