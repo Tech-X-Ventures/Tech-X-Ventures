@@ -150,6 +150,19 @@ A free, voice-first family health companion — live-camera medicine proof with 
 
 <sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/CodeVault/</a></sub>
 
+### 5. DevDeck
+
+**Ship and run all your products from one place.**
+
+- **One dashboard:** Projects, launch checklist, releases, changelog, feedback inbox and Insights.
+- **GitHub launches:** Connect GitHub, link one repository per product, and publish releases straight to it.
+- **Private workspace:** Every user gets their own workspace; no other user can see their projects or data.
+
+<a href="https://tech-x-ventures.github.io/DevDeck/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_DevDeck_Live-126BFF?style=for-the-badge" alt="Try DevDeck Live"></a>
+<a href="https://github.com/Tech-X-Ventures/DevDeck" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-DevDeck-00C8FF?style=for-the-badge&logo=github" alt="DevDeck Repository"></a>
+
+<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/DevDeck/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/DevDeck/</a></sub>
+
 ## 🔬 Innovation & Development
 
 We believe technology should continuously evolve.
