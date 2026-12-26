@@ -105,7 +105,7 @@ Feed it your syllabus and notes, and it builds a daily revision plan and exam-st
 <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_PrepPilot_Live-126BFF?style=for-the-badge" alt="Try PrepPilot Live"></a>
 <a href="https://github.com/Tech-X-Ventures/PrepPilot" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-PrepPilot-00C8FF?style=for-the-badge&logo=github" alt="PrepPilot Repository"></a>
 
-<sub>Status: Live at <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/PrepPilot/</a></sub>
+<sub>Status: Live — v1.3.17 at <a href="https://tech-x-ventures.github.io/PrepPilot/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/PrepPilot/</a></sub>
 
 ### 2. Pocket
 
@@ -120,7 +120,7 @@ Modern expense tracker and client-side financial management dashboard designed f
 <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Pocket_Live-126BFF?style=for-the-badge" alt="Try Pocket Live"></a>
 <a href="https://github.com/Tech-X-Ventures/Pocket" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Pocket-00C8FF?style=for-the-badge&logo=github" alt="Pocket Repository"></a>
 
-<sub>Status: Live at <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Pocket/</a></sub>
+<sub>Status: Live — v1.0.12 at <a href="https://tech-x-ventures.github.io/Pocket/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Pocket/</a></sub>
 
 ### 3. Family Health Companion
 
@@ -135,7 +135,7 @@ A free, voice-first family health companion — live-camera medicine proof with 
 <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_Family_Health_Companion_Live-126BFF?style=for-the-badge" alt="Try Family Health Companion Live"></a>
 <a href="https://github.com/Tech-X-Ventures/Family-Health-Companion" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-Family_Health_Companion-00C8FF?style=for-the-badge&logo=github" alt="Family Health Companion Repository"></a>
 
-<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Family-Health-Companion/</a></sub>
+<sub>Status: Live — v1.0.15 at <a href="https://tech-x-ventures.github.io/Family-Health-Companion/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/Family-Health-Companion/</a></sub>
 
 ### 4. CodeVault
 
@@ -143,12 +143,12 @@ A free, voice-first family health companion — live-camera medicine proof with 
 
 - **Save, search and run:** Save, search and run snippets with collections and tags.
 - **Flashcards and practice:** Flashcards, practice mode, revision reminders and JSON backup.
-- **Free, offline, no login:** Free, offline, no login, installable as an app.
+- **Free, offline-ready, sign-in:** Free and offline-ready, installable as an app. Sign in with Google or an email code; a phone number is required for your account.
 
 <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_CodeVault_Live-126BFF?style=for-the-badge" alt="Try CodeVault Live"></a>
 <a href="https://github.com/Tech-X-Ventures/CodeVault" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-CodeVault-00C8FF?style=for-the-badge&logo=github" alt="CodeVault Repository"></a>
 
-<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/CodeVault/</a></sub>
+<sub>Status: Live — v1.0.13 at <a href="https://tech-x-ventures.github.io/CodeVault/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/CodeVault/</a></sub>
 
 ### 5. DevDeck
 
@@ -161,7 +161,7 @@ A free, voice-first family health companion — live-camera medicine proof with 
 <a href="https://tech-x-ventures.github.io/DevDeck/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Try_DevDeck_Live-126BFF?style=for-the-badge" alt="Try DevDeck Live"></a>
 <a href="https://github.com/Tech-X-Ventures/DevDeck" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Explore-DevDeck-00C8FF?style=for-the-badge&logo=github" alt="DevDeck Repository"></a>
 
-<sub>Status: Live — v1.0.0 at <a href="https://tech-x-ventures.github.io/DevDeck/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/DevDeck/</a></sub>
+<sub>Status: Live — v1.0.2 at <a href="https://tech-x-ventures.github.io/DevDeck/" target="_blank" rel="noopener noreferrer">https://tech-x-ventures.github.io/DevDeck/</a></sub>
 
 ## 🔬 Innovation & Development
 
