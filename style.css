@@ -41,7 +41,7 @@
   --bg-color: #030611;
   --bg-darker: #010309;
   --text-main: #ffffff;
-  --text-muted: #8b9bb4;
+  --text-muted: #a9bad2;
   --text-sub: #a1b0cb;
   --neon-blue: #0088ff;
   --neon-cyan: #00e1ff;
@@ -640,7 +640,7 @@ nav {
 }
 
 .focus-idx {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--neon-cyan);
   letter-spacing: 1px;
@@ -838,7 +838,7 @@ nav {
 
 .capabilities-list li span {
   color: var(--neon-cyan);
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .project-detail-box {
@@ -1107,7 +1107,7 @@ nav {
 }
 
 .badge-label {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.8px;
   color: #9cb2cf;
@@ -1116,7 +1116,7 @@ nav {
 }
 
 .badge-value {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   color: #050b18;
   background: linear-gradient(135deg, #00e1ff 0%, #10b981 100%);
@@ -1224,5 +1224,41 @@ nav {
 
   .stat-number {
     font-size: 38px;
+  }
+}
+
+/* Design audit fix 27 Dec 2026 */
+html, body { overflow-x: clip; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--neon-cyan); outline-offset: 3px;
+}
+blockquote, q { hanging-punctuation: first last; }
+code, pre, kbd, samp { font-variant-numeric: slashed-zero; font-feature-settings: "zero" 1; }
+@media (max-width: 900px) {
+  /* Off-canvas nav: hidden from Tab and pointer until opened,
+     so focus can never shift the page sideways. */
+  nav#navMenu {
+    visibility: hidden;
+    transition: right 0.3s ease, visibility 0s linear 0.3s;
+  }
+  nav#navMenu.active {
+    visibility: visible;
+    transition: right 0.3s ease;
+  }
+  /* Constrain the eclipse visual so it cannot push the hero
+     down the first screen on narrow viewports. */
+  .cosmic-portal-container {
+    width: min(300px, 78vw); height: min(300px, 78vw);
+    margin: 8px auto;
+  }
+  .hero-section { min-height: 0; gap: 28px; margin-bottom: 70px; }
+  .navbar { margin-bottom: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
