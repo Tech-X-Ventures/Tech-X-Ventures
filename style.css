@@ -1262,3 +1262,172 @@ code, pre, kbd, samp { font-variant-numeric: slashed-zero; font-feature-settings
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================
+   1 JAN 2027 — 7 DESIGN METHODS, INSIDE THE BLUE TEMPLATE
+   Identity kept: dark blue cosmic template, Plus Jakarta Sans
+   + Space Grotesk. Polish and structure only, no rebrand.
+   1 Design system tokens  2 Eight-point grid  3 Type scale
+   4 60-30-10 blue family  5 Hero 3D tilt cards (CSS 3D + JS,
+   not Three.js)  6 Scroll reveal (IntersectionObserver, not
+   GSAP)  7 Micro-interactions
+   ========================================================== */
+
+/* ---- 1. Design system tokens (from existing blue colours) ---- */
+:root {
+  --bg: #030611;                 /* 60% — deep blue background */
+  --bg-deep: #010309;
+  --surface: rgba(9, 21, 48, 0.55);   /* 30% — blue surfaces */
+  --surface-2: rgba(12, 28, 64, 0.65);
+  --border: rgba(0, 140, 255, 0.25);
+  --border-soft: rgba(255, 255, 255, 0.08);
+  --text: #ffffff;
+  --text-muted-2: #a9bad2;
+  --text-sub-2: #8c9bb2;
+  --accent: #00e1ff;             /* 10% — cyan accent, used sparingly */
+  --accent-blue: #0088ff;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* 2. Eight-point spacing scale */
+  --s-1: 4px; --s-2: 8px; --s-3: 16px; --s-4: 24px; --s-5: 32px;
+  --s-6: 40px; --s-7: 48px; --s-8: 64px; --s-9: 80px; --s-10: 96px;
+  /* 3. Type scale */
+  --t-display: clamp(40px, 5.2vw, 64px);
+  --t-h2: clamp(28px, 3.4vw, 40px);
+  --t-h3: 24px;
+  --t-lead: 16px;
+  --t-body: 14px;
+  --t-small: 13px;
+  --t-label: 12px;
+  --radius-s: 8px; --radius-m: 16px; --radius-l: 24px;
+  --shadow-card: 0 16px 40px rgba(0, 20, 60, 0.45);
+  --shadow-lift: 0 24px 56px rgba(0, 60, 160, 0.35);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 200ms;
+}
+
+body { font-family: var(--font-body); font-size: var(--t-body); line-height: 1.65; }
+
+/* ---- 2. Eight-point grid: key spacing snapped to scale ---- */
+.page-wrapper { padding: var(--s-5) var(--s-8) var(--s-8); }
+.navbar { margin-bottom: var(--s-8); }
+.brand { gap: var(--s-3); }
+nav { gap: var(--s-5); }
+.hero-section { margin-bottom: var(--s-10); gap: var(--s-6); }
+.badge-pill { margin-bottom: var(--s-5); padding: var(--s-2) var(--s-3); }
+.hero-title { margin-bottom: var(--s-4); }
+.hero-description { margin-bottom: var(--s-5); }
+.hero-right { padding-left: var(--s-4); }
+.stat-item { margin-bottom: var(--s-5); }
+.avatars-group { margin-bottom: var(--s-4); }
+.content-section { padding: var(--s-9) 0; }
+.section-tag { margin-bottom: var(--s-3); }
+.section-heading { margin-bottom: var(--s-5); }
+.section-split { gap: var(--s-7); margin-bottom: var(--s-6); }
+.cards-duo, .projects-showcase { gap: var(--s-5); margin-top: var(--s-5); }
+.focus-grid, .tech-stack-container { gap: var(--s-4); margin-top: var(--s-4); }
+.glow-box { padding: var(--s-5); border-radius: var(--radius-m); }
+.focus-card { padding: var(--s-4); border-radius: var(--radius-m); }
+.project-box { padding: var(--s-6) var(--s-5); border-radius: var(--radius-l); }
+.project-badge { margin-bottom: var(--s-4); }
+.project-summary { margin-bottom: var(--s-4); }
+.capabilities-list { gap: var(--s-2); margin-bottom: var(--s-5); }
+.project-footer { gap: var(--s-3); }
+.collab-hero { padding: var(--s-8) var(--s-6); border-radius: var(--radius-l); }
+.contact-links-grid { gap: var(--s-3); }
+.footer { margin-top: var(--s-8); padding-top: var(--s-6); }
+
+/* ---- 3. Type scale ---- */
+.hero-title { font-family: var(--font-display); font-size: var(--t-display); line-height: 1.05; letter-spacing: -0.02em; font-weight: 600; }
+.section-heading { font-family: var(--font-display); font-size: var(--t-h2); line-height: 1.15; letter-spacing: -0.01em; }
+.project-title-row h3 { font-size: var(--t-h3); }
+.glow-box h3 { font-size: 20px; }
+.body-lead { font-size: var(--t-lead); line-height: 1.7; }
+.body-sub, .approach-list li { font-size: var(--t-body); }
+.hero-description, .project-summary, .glow-box p { font-size: var(--t-body); line-height: 1.7; }
+.focus-card p, .capabilities-list li, .stage-desc { font-size: var(--t-small); line-height: 1.65; }
+.section-tag, .focus-idx, .project-number { font-size: var(--t-label); letter-spacing: 0.14em; }
+.stat-number { font-family: var(--font-display); font-size: clamp(36px, 3.6vw, 48px); }
+.stat-label { font-size: var(--t-small); color: var(--text-sub-2); }
+.glass-info-card p { font-size: var(--t-small); line-height: 1.65; }
+.brand-text { font-family: var(--font-display); letter-spacing: 0.04em; }
+
+/* ---- 4. 60-30-10 within the blue family ---- */
+/* 60 deep blue bg, 30 blue surfaces/text tones, 10 cyan accent */
+.glow-box, .project-box { background: var(--surface); border-color: var(--border); box-shadow: var(--shadow-card); }
+.focus-card, .tech-category, .roadmap-table-wrap { background: rgba(8, 18, 40, 0.5); }
+.section-tag, .focus-idx, .project-number { color: var(--accent); }
+.accent-text { background: linear-gradient(135deg, var(--accent) 0%, var(--accent-blue) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.philosophy-box { border-left-color: var(--accent); background: rgba(0, 140, 255, 0.07); }
+.badge-value { background: linear-gradient(135deg, var(--accent) 0%, var(--accent-blue) 100%); color: #02101f; }
+
+/* ---- 5. Hero 3D tilt cards (CSS 3D transforms + JS) ---- */
+.hero-section { perspective: 1200px; }
+.glass-info-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 240ms var(--ease), border-color var(--dur) ease, box-shadow 240ms ease;
+}
+.glass-info-card.tilting { transition: border-color var(--dur) ease; box-shadow: var(--shadow-lift), 0 0 24px rgba(0, 140, 255, 0.18); }
+.stat-item { transform-style: preserve-3d; transition: transform 240ms var(--ease); }
+
+/* ---- 6. Scroll reveal (IntersectionObserver adds .in-view) ---- */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 560ms var(--ease), transform 560ms var(--ease); transition-delay: var(--reveal-delay, 0ms); }
+.reveal.in-view { opacity: 1; transform: none; }
+
+/* ---- 7. Micro-interactions ---- */
+a, button { -webkit-tap-highlight-color: transparent; }
+.btn-primary, .hire-btn, .link-btn, .nav-pill, .techx-download-latest {
+  transition: transform var(--dur) var(--ease), background-color var(--dur) ease, color var(--dur) ease, border-color var(--dur) ease, box-shadow var(--dur) ease;
+  min-height: 40px;
+}
+.btn-primary:hover, .hire-btn:hover { transform: translateY(-2px); }
+.btn-primary:active, .hire-btn:active, .link-btn:active, .nav-pill:active, .techx-download-latest:active { transform: translateY(0) scale(0.98); }
+.link-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 80, 200, 0.25); }
+.nav-link { position: relative; padding: var(--s-2) 0; }
+.nav-link::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 240ms var(--ease); }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+.project-box, .focus-card, .glow-box, .contact-card, .tag, .collab-chip {
+  transition: transform 240ms var(--ease), border-color var(--dur) ease, background-color var(--dur) ease, box-shadow 240ms ease;
+}
+.project-box:hover, .glow-box:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); border-color: rgba(0, 200, 255, 0.45); }
+.focus-card:hover { transform: translateY(-3px); }
+.tag:hover { transform: translateY(-1px); }
+.menu-toggle { min-width: 40px; min-height: 40px; align-items: center; justify-content: center; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ---- Responsive: keep 8pt rhythm, no side scroll ---- */
+@media (max-width: 900px) {
+  .page-wrapper { padding: var(--s-4) var(--s-4) var(--s-7); }
+  .navbar { margin-bottom: var(--s-6); }
+  .hero-section { gap: var(--s-6); margin-bottom: var(--s-8); }
+  .content-section { padding: var(--s-7) 0; }
+  .collab-hero { padding: var(--s-6) var(--s-4); }
+  .project-box { padding: var(--s-5) var(--s-4); }
+  .brand-text { font-size: 16px; }
+}
+@media (max-width: 480px) {
+  .page-wrapper { padding: var(--s-3) var(--s-3) var(--s-6); }
+  .hero-title { font-size: clamp(34px, 10vw, 40px); }
+  .section-heading { font-size: 28px; }
+  .glass-info-card { max-width: 100%; }
+  .project-footer .link-btn, .project-footer .techx-download-latest { flex: 1 1 auto; justify-content: center; text-align: center; }
+}
+
+/* ---- Reduced motion: everything still, fully visible ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .glass-info-card, .stat-item, .project-box, .focus-card, .glow-box { transition: none; }
+  .portal-ring, .pulse-dot { animation: none; }
+}
+
+/* Mobile first paint: portal sits behind hero, never pushes nav down */
+@media (max-width: 900px) {
+  .cosmic-portal-container {
+    position: absolute; top: 72px; left: auto; right: -96px;
+    transform: none; width: 300px; height: 300px; margin: 0;
+    opacity: 0.55; z-index: 0;
+  }
+}
+.stat-item, .avatars-group { position: relative; z-index: 2; text-shadow: 0 2px 12px rgba(1, 3, 9, 0.9); }
