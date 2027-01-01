@@ -1431,3 +1431,84 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   }
 }
 .stat-item, .avatars-group { position: relative; z-index: 2; text-shadow: 0 2px 12px rgba(1, 3, 9, 0.9); }
+
+/* ==========================================================
+   GAP FIX 1 JAN 2027 — dead space removed, blue template kept
+   Root causes: hero min-height calc(100vh-170px) + 96px hero
+   margin + 80px section padding stacked into ~250px of empty
+   dark space; stats stacked vertically on mobile making the
+   hero over-long; oversized portal/centre column on desktop.
+   ========================================================== */
+.page-wrapper { padding-top: var(--s-4); }
+.navbar { margin-bottom: var(--s-6); }
+.hero-section {
+  min-height: 0;
+  margin-bottom: var(--s-7);
+  gap: var(--s-5);
+  grid-template-columns: 1.1fr 0.65fr 0.9fr;
+}
+.cosmic-portal-container { width: 520px; height: 520px; top: 340px; }
+.stat-item { margin-bottom: var(--s-4); }
+.avatars-group { margin-bottom: var(--s-3); }
+.content-section { padding: var(--s-7) 0; }
+.section-split { margin-bottom: var(--s-5); }
+.cards-duo, .projects-showcase { margin-top: var(--s-4); }
+.focus-grid, .tech-stack-container { margin-top: var(--s-3); }
+.footer { margin-top: var(--s-7); }
+
+@media (max-width: 1200px) {
+  .hero-section { grid-template-columns: 1.1fr 0.9fr; gap: var(--s-5); }
+  .cosmic-portal-container { width: 440px; height: 440px; top: 320px; left: 68%; }
+}
+
+@media (max-width: 900px) {
+  .navbar { margin-bottom: var(--s-5); }
+  .hero-section {
+    grid-template-columns: 1fr;
+    gap: var(--s-5);
+    margin-top: 0;
+    margin-bottom: var(--s-6);
+  }
+  .hero-left { max-width: 100%; }
+  .badge-pill { margin-bottom: var(--s-4); }
+  .hero-description { margin-bottom: var(--s-4); max-width: 100%; }
+  /* Stats in one row instead of a tall vertical stack */
+  .hero-right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s-3);
+    padding-left: 0;
+    width: 100%;
+  }
+  .stat-item { margin-bottom: 0; }
+  .stat-number { font-size: 30px; }
+  .stat-label { font-size: 11.5px; line-height: 1.45; }
+  .avatars-group, .glass-info-card { grid-column: 1 / -1; }
+  .avatars-group { margin: 0; }
+  .glass-info-card { max-width: 100%; }
+  .content-section { padding: var(--s-6) 0; }
+  .section-split { gap: var(--s-5); }
+  .cosmic-portal-container {
+    width: 260px; height: 260px; top: 64px; right: -110px; opacity: 0.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section { gap: var(--s-4); margin-bottom: var(--s-5); }
+  .content-section { padding: var(--s-5) 0; }
+  .stat-number { font-size: 26px; }
+}
+
+/* Gap fix: tablet/Windows narrow window — nav must not wrap */
+@media (max-width: 1200px) and (min-width: 901px) {
+  .page-wrapper { padding-left: var(--s-6); padding-right: var(--s-6); }
+  .brand-text { font-size: 17px; white-space: nowrap; }
+  nav { gap: var(--s-3); }
+  .nav-link, .nav-pill, .hire-btn { white-space: nowrap; }
+  .nav-pill { padding: var(--s-2) var(--s-3); }
+  .hire-btn { padding: var(--s-2) var(--s-3); margin-left: 0; }
+}
+
+/* Gap fix: reveal never leaves a fully empty-looking gap */
+.reveal { opacity: 0.25; transform: translateY(16px); transition-duration: 420ms; }
+.reveal.in-view { opacity: 1; transform: none; }
